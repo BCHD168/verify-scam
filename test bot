@@ -1,0 +1,9 @@
+# Clone the repository to your computer
+git clone https://github.com/BCHD168/verify-scam.git
+cd verify-scam
+
+# Create/edit files in your text editor or IDE
+# Then add and commit them
+git add .
+git commit -m "Add initial project structure"
+git push origin main

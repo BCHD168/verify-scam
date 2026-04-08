@@ -1,0 +1,11 @@
+bot/
+├─ app/
+│   ├─ main.py               # FastAPI entry point
+│   ├─ image_service.py      # reverse‑image + AI‑detector wrappers
+│   ├─ nlp_service.py        # scam‑detector model + rule engine
+│   └─ utils.py              # helper functions (hash, consent, etc.)
+├─ models/
+│   ├─ ai_image_detector.pt  # torch checkpoint
+│   └─ scam_text_classifier/ # HuggingFace model folder
+├─ requirements.txt
+└─ Dockerfile
